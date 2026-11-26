@@ -1,0 +1,27 @@
+{
+  "name": "cachelens",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cache consistency auditor for Redis and MongoDB",
+  "workspaces": [
+    "packages/*",
+    "server",
+    "dashboard",
+    "examples/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.15.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}
