@@ -10,6 +10,13 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    services:
+      mongodb:
+        image: mongo:7.0
+        ports: ["27017:27017"]
+      redis:
+        image: redis:7.4
+        ports: ["6379:6379"]
 
     steps:
       - name: Checkout repository
