@@ -7,7 +7,8 @@ export default tseslint.config(
     ignores: [
       "node_modules/**",
       "dist/**",
-      "dashboard/**"
+      "dashboard/**",
+      ".github/modernize/.runtime/**"
     ]
   },
   js.configs.recommended,
