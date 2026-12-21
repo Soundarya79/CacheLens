@@ -1,3 +1,3 @@
 // Public entry point for the CacheLens SDK.
 
-export {};
+export { versionPlugin } from './versionPlugin.js';
