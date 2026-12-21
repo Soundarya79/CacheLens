@@ -15,5 +15,12 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit"
-  }
+  },
+  "devDependencies": {
+    "mongoose": "^8.24.15"
+  },
+  
+"peerDependencies": {
+  "mongoose": "^8.0.0"
+}
 }
