@@ -16,11 +16,11 @@
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
-  "devDependencies": {
-    "mongoose": "^8.24.15"
+    "devDependencies": {
+    "mongoose": "^9.13.6"
   },
-  
-"peerDependencies": {
-  "mongoose": "^8.0.0"
-}
+  "peerDependencies": {
+    "mongoose": "^9.13.6"
+  }
+
 }

@@ -112,9 +112,9 @@ export function createApp(
 
       // 1. Update the product in MongoDB
       const updatedProduct = await Product.findOneAndUpdate(
-        { productId },
-        { $set: { price: newPrice } },
-        { new: true, runValidators: true }
+      { productId },
+      { $set: { price: newPrice } },
+      { returnDocument: 'after', runValidators: true }
       ).lean();
 
       if (!updatedProduct) {

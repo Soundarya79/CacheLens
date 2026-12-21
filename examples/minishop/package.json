@@ -11,7 +11,7 @@
   "dependencies": {
     "dotenv": "^18.0.10",
     "express": "^5.1.0",
-    "mongoose": "^8.0.0",
+    "mongoose": "^9.13.6",
     "redis": "^5.0.0"
   },
   "devDependencies": {
